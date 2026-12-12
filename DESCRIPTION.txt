@@ -1,0 +1,1 @@
+Zombie survival shooter with six shots per reload, a flashlight and waves that grow with your score.

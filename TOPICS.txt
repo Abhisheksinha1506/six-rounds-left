@@ -1,0 +1,7 @@
+arcade
+horror
+shooter
+zombie-game
+browser-game
+html5-canvas
+javascript
