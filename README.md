@@ -8,6 +8,9 @@ Zombie survival shooter with six shots per reload, a flashlight and waves that g
 
 **Play it:** https://six-rounds-left.vercel.app
 
+
+![six-rounds-left Architecture](docs/architecture.svg)
+
 ## Features
 
 - **Faithful zombie AI**: each zombie is born facing a random
